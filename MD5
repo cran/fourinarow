@@ -1,0 +1,17 @@
+51b1e8c93a91f32636a455a4b410dd72 *DESCRIPTION
+6cf6118fbafb640b9145aedd9ceee369 *LICENSE
+c7c41446fc3a644ab53e0633b4f5c956 *NAMESPACE
+8b3e5af6936fb1037a30774c8b8f13d2 *R/play4inaRow.R
+59e4a3080ee0ea8d58584fda9bbf1230 *R/players.R
+b066577ccc1b6966fc1ce10ef14b3b44 *R/utils.R
+8761d96b9c608543cff1dcc9fc65a91f *build/vignette.rds
+94881b45ec0d2f1b2e841a1f7470c966 *inst/doc/fourinarow.R
+77f660992eb66477f741c224a36b4607 *inst/doc/fourinarow.html
+17a18ae36315d143a4bc87ba48751b5c *inst/doc/fourinarow.qmd
+62beafee2c92e90051ce41e0b14acc07 *man/bots.Rd
+43d4afba03973d4d36b744400eedcd85 *man/getSetsof4.Rd
+ed56b67a5502c17d5ff3ceab00e492ba *man/humanPlayer.Rd
+9418908528d8f20dfc710a02f286ff9d *man/invertPieces.Rd
+912a9e06a93d50df462b4710fb4ca743 *man/play4inaRow.Rd
+b2d862226b9fd40e56bb4d0a7b526f56 *man/testBots.Rd
+17a18ae36315d143a4bc87ba48751b5c *vignettes/fourinarow.qmd
